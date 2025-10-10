@@ -10,9 +10,9 @@ This composable Kotlin function creates a simulated whiteboard, and all the deta
  - reset the canvas from scratch
 
 ## Function-wide Variables:
- - currentColor (stores the color value that the user is currently drawing in)
+ - currentColor (stores the color value that the user is currently drawing in, defaults to black)
  - lines (the list of lines that the user has drawn on the canvas)
- - brushsize (a float value that defines what size the pencil is)
+ - brushsize (a float value that defines what size the pencil is, defaults to 10)
  - isEraser (boolean value that describes whether the pencil is currently in 'erase' mode)
  - canDraw (boolean value that describes if the player can draw: if they can, the canvas will accept any lines made)
  - remainingTime (float value storing how much time the player has left to draw on the canvas)
@@ -31,5 +31,23 @@ This composable Kotlin function creates a simulated whiteboard, and all the deta
 
 
 ## Canvas
-The canvas is a 400 by 400 space of screen that takes in the input of a player, and converts it into a line which is stored in the list of lines. Various pieces of information critical to the existence of a line are stored, such as the start, end, color, and brush size. 
+The canvas is a 400 by 400 space of screen that consumes the drag gesture of the user, and converts it into a line which is stored in the list of lines. Various pieces of information critical to the existence of a line are stored, such as the start, end, color, and brush size. 
+
+### Important Variables
+ - endOBS: Boolean value that determines whether the end of a line is "out of bounds". If it is- then that part of a line is cut off. This allows the canvas to have a designated area that does not extend off screen.
+ - startOBS: Boolean value that determines whether the start of a line is "out of bounds". While intuitively this might seem unnecessary (since the canvas is only over a certain area of the screen, and any lines started outside of this wouldn't be added), this variable is **highly** necessary to the establishment of boundaries. Without this variable, the user can draw outside of the boundary if their drag gesture is fast enough.
+
+
+# Functions
+## selectColor
+Maps the color button the user selects to their brush color. Once that button is picked, the flag is set for currentColor to change to that value. 
+
+## brushSizeSelector
+If the user enters a valid value, the brush size is changed to that value. If the value entered is invalid or empty, we keep the current size. 
+### Important Variables
+ - isEraser: Works in tandem with keepMode to ensure that the user isn't unintentionally switching back to "draw" mode if they're supposed to be erasing. 
+ - keepMode: If the user is currently in "eraser" mode, then this is required to ensure that they are still in "eraser" mode after changing the brush thickness. 
+
+
+
 
