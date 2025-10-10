@@ -49,5 +49,6 @@ If the user enters a valid value, the brush size is changed to that value. If th
  - keepMode: If the user is currently in "eraser" mode, then this is required to ensure that they are still in "eraser" mode after changing the brush thickness. 
 
 
+## saveDrawing 
 
 
