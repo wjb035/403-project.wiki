@@ -9,6 +9,9 @@ This composable Kotlin function creates a simulated whiteboard, and all the deta
  - save their drawing to their phone storage
  - reset the canvas from scratch
 
+<img width="395" height="858" alt="image" src="https://github.com/user-attachments/assets/c90ffb55-2b95-41e2-a45c-76858028501c" />
+
+
 ## Function-wide Variables:
  - currentColor (stores the color value that the user is currently drawing in, defaults to black)
  - lines (the list of lines that the user has drawn on the canvas)
