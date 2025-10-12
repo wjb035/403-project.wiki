@@ -51,4 +51,4 @@ If the user enters a valid value, the brush size is changed to that value. If th
 
 ## saveDrawing 
 
-
+Converts the list of lines into a bitmap using the coordinates, color, and width of the line the user has selected. It saves this bitmap as an image (setting the file name to the current time), and saves it to a specific directory for the whiteboard simulator as a PNG. If it is unable to, it simply displays a non-intrusive notification to the user.
