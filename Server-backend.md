@@ -19,7 +19,7 @@ The app itself currently consists of two screens, a login screen and a register 
 
 <img width="379" height="840" alt="Screenshot 2025-10-13 085153" src="https://github.com/user-attachments/assets/60162c5a-e066-4343-b6c9-f3ba96773e36" />
 
-### Android app components:
+### Components
 * **Activities**
    * `LoginActivity.java` handles user login.
    * `RegisterActivity.java` handles user registration
