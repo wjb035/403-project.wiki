@@ -74,14 +74,14 @@ The app itself currently consists of two screens, a login screen and a register 
 
 ### Android app components:
 * **Activities**
-   * _LoginActivity.java_ handles user login.
-   * _RegisterActivity.java_ handles user registration
-   * _MainActivity.java_ displays the main-screen post-login. Currently, it only redirects user to Login
+   * `LoginActivity.java` handles user login.
+   * `RegisterActivity.java` handles user registration
+   * `MainActivity.java` displays the main-screen post-login. Currently, it only redirects user to Login
 * **Network Layer**
-   * _ApiService.java_ defines endpoints /login and /register
-   * _RetrofitClient.java_ configures Retrofit with backend base URL
+   * `ApiService.java` defines endpoints /login and /register
+   * `RetrofitClient.java` configures Retrofit with backend base URL
 * **Model**
-   * _User.java_ Represents user data (username and password)
+   * `User.java` Represents user data (username and password)
 
 ### UI Workflow:
 1. Upon launching the application, the user will be greeted with a login screen. From there, they can enter a username and password to log into the app.
@@ -99,9 +99,9 @@ The app itself currently consists of two screens, a login screen and a register 
 The Spring Boot backend acts as a bridge between the Android app and the MySQL database. It exposes REST APIs and handles the backend logic. More specifically, it processes HTTPS requests, validates input, and executes SQL operations. The Spring Boot project was created using https://start.spring.io/.
 ### Spring Boot Backend Components:
 * **Main Files**
-   * _BackendApplication.java_ acts as the entry point for the Spring Boot server
-   * _User.java_ is a model class that represents user identity
-   * _UserRepository.java_ acts as the interface to perform database operations.
-   * _UserController.java_ Handles /api/users/register requests and /api/users/login requests
+   * `BackendApplication.java` acts as the entry point for the Spring Boot server
+   * `User.java` is a model class that represents user identity
+   * `UserRepository.java` acts as the interface to perform database operations.
+   * `UserController.java` handles `/api/users/register` requests and `/api/users/login` requests
 
  
