@@ -88,7 +88,7 @@ The app itself currently consists of two screens, a login screen and a register 
 
 <img width="379" height="840" alt="Screenshot 2025-10-13 085153" src="https://github.com/user-attachments/assets/60162c5a-e066-4343-b6c9-f3ba96773e36" />
 
-### Android app components:
+### Components
 * **Activities**
    * `LoginActivity.java` handles user login.
    * `RegisterActivity.java` handles user registration
@@ -99,7 +99,7 @@ The app itself currently consists of two screens, a login screen and a register 
 * **Model**
    * `User.java` Represents user data (username and password)
 
-### UI Workflow:
+### UI Workflow
 1. Upon launching the application, the user will be greeted with a login screen. From there, they can enter a username and password to log into the app.
 2. On the login screen, the user can enter their username and password to log in.
    * If the user is found in the database with matching credentials, then a toast will appear reading "Login successful." Else it will display "Login failed."
@@ -116,7 +116,7 @@ The app itself currently consists of two screens, a login screen and a register 
 
 ## Spring Boot Server
 The Spring Boot project was created using https://start.spring.io/. The Spring Boot Server acts as a bridge between the Android app and the MySQL database. It exposes REST APIs and handles the backend logic. More specifically, it processes HTTPS requests, validates input, and executes SQL operations. While Spring Boot acts as the API, JDBC driver and MySQL-connector driver actually interface directly with the MySQL Database. 
-### Components:
+### Components
 * **Main Files**
    * `BackendApplication.java` acts as the entry point for the Spring Boot server
    * `User.java` is a model class that represents user identity
