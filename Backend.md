@@ -1,5 +1,12 @@
 
 # Backend
+The backend of the android app consists of four separate components working in unison:
+
+An example Android app that contains the user interface for a login page and registration page.
+A Java-based API communication layer using Retrofit and JDBC.
+A Spring Boot backend server that handles the logic and SQL queries for the database.
+A MySQL Database that stores user credentials (username, password, etc.)
+
 <img width="742" height="512" alt="image" src="https://github.com/user-attachments/assets/7423fe7f-9fa3-49a5-af1f-af9e6954002a" />
 
 ## Android app
