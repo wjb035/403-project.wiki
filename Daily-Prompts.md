@@ -2,12 +2,17 @@
 This collection of functions handles the generating, storing, displaying, and scheduling of draw-able prompts.
 
 ## The ability for the user to:
-* eat poop
-* throw poop
-* dildo fantasy palace
-
+* see their prompt while accessing the whiteboard
+* understand the words given in the prompt
+* access the prompt at a random interval each day between certain times
 
 ## Classes, Objects, and Composable Functions
+* WordFetch
+* WordNetProvider
+* PromptActivity
+* DailyPromptWorker
+* ScheduleDailyPrompt
+* App
 
 ## Prompter
 
