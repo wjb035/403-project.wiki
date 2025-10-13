@@ -40,6 +40,13 @@ The canvas is a 400 by 400 space of screen that consumes the drag gesture of the
  - endOBS: Boolean value that determines whether the end of a line is "out of bounds". If it is- then that part of a line is cut off. This allows the canvas to have a designated area that does not extend off screen.
  - startOBS: Boolean value that determines whether the start of a line is "out of bounds". While intuitively this might seem unnecessary (since the canvas is only over a certain area of the screen, and any lines started outside of this wouldn't be added), this variable is **highly** necessary to the establishment of boundaries. Without this variable, the user can draw outside of the boundary if their drag gesture is fast enough.
 
+## Backend
+The backend of the android app consists of four separate components working together in unison:
+1. An example **Android app** that contains the user interface for a login page and registration page.
+2. A **Spring Boot backend server** that handles the logic and SQL queries for the database.
+3. A **MySQL Database** that stores user credentials (username, password, etc.)
+4. and a Java-based *API communication layer* using Retrofit and JDBC.
+
 
 # Functions
 ## selectColor
