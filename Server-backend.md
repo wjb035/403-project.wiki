@@ -8,8 +8,7 @@ The backend of the android app consists of four separate segments working in uni
 4. A **MySQL Database** that stores user credentials (username, password, etc.)
 
 Here's a helpful flowchart depicting the four components working together...
-
-***
+<br>
 
 <img width="742" height="512" alt="image" src="https://github.com/user-attachments/assets/7423fe7f-9fa3-49a5-af1f-af9e6954002a" />
 
