@@ -30,7 +30,7 @@ The app itself currently consists of two screens, a login screen and a register 
 * **Model**
    * `User.java` Represents user data (username and password)
 
-### UI Workflow:
+### UI Workflow
 1. Upon launching the application, the user will be greeted with a login screen. From there, they can enter a username and password to log into the app.
 2. On the login screen, the user can enter their username and password to log in.
    * If the user is found in the database with matching credentials, then a toast will appear reading "Login successful." Else it will display "Login failed."
