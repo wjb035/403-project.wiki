@@ -77,6 +77,8 @@ If the user enters a valid value, the brush size is changed to that value. If th
 Converts the list of lines into a bitmap using the coordinates, color, and width of the line the user has selected. It saves this bitmap as an image (setting the file name to the current time), and saves it to a specific directory for the whiteboard simulator as a PNG. If it is unable to, it simply displays a non-intrusive notification to the user.
 
 # Backend
+<img width="742" height="512" alt="image" src="https://github.com/user-attachments/assets/7423fe7f-9fa3-49a5-af1f-af9e6954002a" />
+
 ## Android app
 The android app provides a user interface for registration and login. It is built using Java, Kotlin, and XML. It communicates with the backend via Retrofit.
 
