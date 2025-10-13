@@ -47,14 +47,14 @@ The backend of the android app consists of four separate components working in u
 3. A **Spring Boot backend server** that handles the logic and SQL queries for the database.
 4. A **MySQL Database** that stores user credentials (username, password, etc.)
 
-### Registration flow:
+### Registration flow
 1. In app, user enters credentials.
 2. Retrofit sends a POST request to registration file in Spring Boot server.
 3. Spring Boot server receives the data, inserts it into MySQL.
 4. The server responds with a JSON confirmation.
 5. App displays a success message.
 
-### Login flow:
+### Login flow
 1. In app, user enters credentials.
 2. Retrofit sends a POST request to login file in Spring Boot server.
 3. Server checks credentials in MySQL via JPA.
