@@ -1,7 +1,6 @@
 
 # Server backend
 The backend of the android app consists of four separate segments working in unison:
-
 1. An example **Android app** that contains the user interface for a login page and registration page.
 2. A Java-based **API communication layer** using Retrofit and JDBC.
 3. A Spring Boot **backend server** that handles the logic and SQL queries for the database.
