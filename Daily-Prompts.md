@@ -55,7 +55,7 @@ This is a singleton that initializes the WordNet dictionary lazily, which delays
 ## Daily Prompt Scheduler
 
 ### DailyPromptWorker
-
+Additionally, this function serves to open the whiteboard to the user each day.
 ### ScheduleDailyPrompt
 
 ### App
