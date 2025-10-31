@@ -31,7 +31,7 @@ This composable Kotlin function creates a simulated whiteboard, and all the deta
 - Reset: Completely clears the lines off the user's screen, meaning they can restart their drawing. 
 - Save: Saves the drawing to the user's device
 - Erase: Marks isEraser as true, allowing the player to erase their lines.
-
+- Share: User can share their drawing to messaging apps and social media apps.
 
 ## Canvas
 The canvas is a 400 by 400 space of screen that consumes the drag gesture of the user, and converts it into a line which is stored in the list of lines. Various pieces of information critical to the existence of a line are stored, such as the start, end, color, and brush size. 
