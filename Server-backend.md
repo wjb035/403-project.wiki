@@ -63,6 +63,19 @@ The Spring Boot project was created using https://start.spring.io/. The Spring B
 ## MySQL Database
 The user database in MySQL stores user account information for authentication and registration. Usernames are not case sensitive.
 * SQL table automatically assigns a unique **user ID** number for each user when they register.
+* **ID** is a unique identification integer that increments with each new user added
 * **Username** field must be between 1-50 characters long.
 * **Password** field must be between 1-255 characters long.
+* **Bio** field can hold any amount of text.
+* **Profile Picture** field must be between 1-255 characters long, stores the profile picture URL.
+* **Created_at** is the automatically determined timestamp that the user was created at.
+
+Other tables follow a similar format and include:
+* **Prompts** which stores the prompts and gives them dates and timestamps.
+* **Drawings** which stores the 
+
 <img width="510" height="82" alt="Screenshot 2025-10-13 102113" src="https://github.com/user-attachments/assets/b7376941-91ca-4c5a-8c38-214d40e69606" />
+
+
+## AWS Aurora Database
+The SQL database is hosted with Amazon Web Services using Aurora RDS. This server is accessible by the backend and is used to maintain persistent storage for prompts, drawings, users, etc. 
