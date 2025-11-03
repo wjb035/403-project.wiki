@@ -2,6 +2,7 @@ Navigation Controller:
 Basic UI Roadmap:
 <img width="1000" height="1000" alt="UIroadmap" src="https://github.com/user-attachments/assets/8ea43002-8461-41ee-b6d4-d735a00574c8" />
 
+# Overview of MainActivity.kt
 * Navigation controller is defined in MainActivity.kt
 * When a button is pressed, the button calls NavController which retrieves the appropriate route.
 * Icons are currently controlled by function getIconForItem(item), which returns the file path of the appropriate icon when provided a route/(item).
@@ -13,6 +14,6 @@ Basic UI Roadmap:
 3. Polish UI
 4. More to come...
 
-Icons so far:  
+# Icons so far:  
 <img width="720" height="1080" alt="Icons" src="https://github.com/user-attachments/assets/7788ddd2-4ad4-4357-8cab-cb0bc988b60f" />
 
