@@ -70,8 +70,11 @@ The user database in MySQL stores user account information for authentication an
 * **Created_at** is the automatically determined timestamp that the user was created at.
 
 Other tables follow a similar format and include:
-   * `**Prompts** which stores the prompts and gives them dates and timestamps.
-   * ` **Drawings** which stores the 
+   * `**Prompts**` which stores the prompts and gives them dates and timestamps.
+   * `**Drawings**` which stores the drawings the users create as well as their urls, cached like counts, user ID associations, and timestamps.
+   * `**Drawing Likes**` which stores the likes from each user to each drawing, with automatic deletion of likes upon user termination.
+   * `**User Settings**` which stores user preferences such as theme and notifications
+   * `**Followers**` which stores the follower count for each user and automatically deletes upon user termination.
 
 <img width="510" height="82" alt="Screenshot 2025-10-13 102113" src="https://github.com/user-attachments/assets/b7376941-91ca-4c5a-8c38-214d40e69606" />
 
