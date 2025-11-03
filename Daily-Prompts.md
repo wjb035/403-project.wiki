@@ -49,7 +49,7 @@ This function will create the final prompt, by first selecting a noun with getGo
 This is a singleton that initializes the WordNet dictionary lazily, which delays this until it is necessary and helps the algorithm be more efficient. It is a singular object that uses extJWNL to achieve this goal. This dictionary is passed into WordFetch to be used for prompts.
 
 ### PromptActivity
-
+This is a test activity that has a single button, which is used to generate and display prompts on command.
 
 
 ## Daily Prompt Scheduler
