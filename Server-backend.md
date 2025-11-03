@@ -53,6 +53,9 @@ The Spring Boot project was created using https://start.spring.io/. The Spring B
    * `User.java` is a model class that represents user identity
    * `UserRepository.java` acts as the interface to perform database operations.
    * `UserController.java` handles `/api/users/register` requests and `/api/users/login` requests
+   * `Drawing.java`
+   * `DrawingRepository.java`
+   * `DrawingController.java`
 
 ## MySQL Database
 The user database in MySQL stores user account information for authentication and registration. Usernames are not case sensitive.
