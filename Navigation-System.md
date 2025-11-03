@@ -14,4 +14,5 @@ Basic UI Roadmap:
 4. More to come...
 
 Icons so far:
-<img width="1280" height="720" alt="Icons" src="https://github.com/user-attachments/assets/fbcaa146-296a-42ba-84ae-6e978f0380ed" />
+<img width="720" height="1080" alt="Icons" src="https://github.com/user-attachments/assets/7788ddd2-4ad4-4357-8cab-cb0bc988b60f" />
+
