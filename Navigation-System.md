@@ -13,6 +13,6 @@ Basic UI Roadmap:
 3. Polish UI
 4. More to come...
 
-Icons so far:
+Icons so far:  
 <img width="720" height="1080" alt="Icons" src="https://github.com/user-attachments/assets/7788ddd2-4ad4-4357-8cab-cb0bc988b60f" />
 
