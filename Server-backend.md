@@ -78,6 +78,9 @@ Other tables follow a similar format and include:
 
 <img width="510" height="82" alt="Screenshot 2025-10-13 102113" src="https://github.com/user-attachments/assets/b7376941-91ca-4c5a-8c38-214d40e69606" />
 
-
 ## AWS Aurora Database
 The SQL database is hosted with Amazon Web Services using Aurora RDS. This server is accessible by the backend and is used to maintain persistent storage for prompts, drawings, users, etc. 
+
+### Prompt Storage and Scheduling
+
+The backend contains the WordFetch, WordNetProvider, SchedulerConfig, and BackendWordFetcher kotlin files in the package "prompter." This package is responsible for the daily generation and scheduling of prompts, which are then displayed by each user's device. These programs are explained in detail in the prompt section of this wiki. 
