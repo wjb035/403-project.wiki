@@ -12,3 +12,6 @@ Basic UI Roadmap:
 2. Link to settings screen\n
 3. Polish UI
 4. More to come...
+
+Icons so far:
+<img width="1280" height="720" alt="Icons" src="https://github.com/user-attachments/assets/fbcaa146-296a-42ba-84ae-6e978f0380ed" />
