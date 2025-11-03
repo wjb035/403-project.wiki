@@ -53,9 +53,12 @@ The Spring Boot project was created using https://start.spring.io/. The Spring B
    * `User.java` is a model class that represents user identity
    * `UserRepository.java` acts as the interface to perform database operations.
    * `UserController.java` handles `/api/users/register` requests and `/api/users/login` requests
-   * `Drawing.java`
-   * `DrawingRepository.java`
-   * `DrawingController.java`
+   * `Drawing.java`is a model class that represents a drawing entity, with an associated user, image url, and like count.
+   * `DrawingRepository.java`acts as the interface, defining methods for sorting the drawings.
+   * `DrawingController.java` handles requests to return the drawings and sort them by likes or timestamp, to store the drawing to the users profile, and to like and unlike the drawing.
+   * `Prompt.java`is a model class that represents a prompt entity, which uses WordFetch to generate a string that is stored daily.
+   * `PromptRepository.java`acts as the interface once more, defining a method to return the latest prompt.
+   * `PromptController.java` handles requests to get todays prompt, as well as the scheduling of the next prompt generation. This runs every day at midnight.
 
 ## MySQL Database
 The user database in MySQL stores user account information for authentication and registration. Usernames are not case sensitive.
