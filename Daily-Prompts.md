@@ -14,9 +14,8 @@ This collection of functions handles the generating, storing, displaying, and sc
 * WordFetch
 * WordNetProvider
 * PromptActivity
-* DailyPromptWorker
-* ScheduleDailyPrompt
-* App
+* SchedulerConfig
+* BackendWordFetcher
 
 ## Prompter
 Functions in this package are in charge of initializing the wordnet dictionary, creating the prompt itself through a weighting algorithm, fine tuning the prompt to become human readable, and displaying it to the user.
@@ -54,8 +53,9 @@ This is a test activity that has a single button, which is used to generate and 
 
 ## Daily Prompt Scheduler
 
-### DailyPromptWorker
-Additionally, this function serves to open the whiteboard to the user each day.
+### BackendWordFetcher
+This is a kotlin wrapper that allows the backend to interact with the prompt generator. It accomplishes this task getting a prompt with the condition "runBlocking," which allows java to call a kotlin suspend function as a simple blocking function. This is a very simple spring boot helper class.
+
 ### ScheduleDailyPrompt
 
 ### App
