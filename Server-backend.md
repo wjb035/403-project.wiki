@@ -81,6 +81,12 @@ Other tables follow a similar format and include:
 ## AWS Aurora Database
 The SQL database is hosted with Amazon Web Services using Aurora RDS. This server is accessible by the backend and is used to maintain persistent storage for prompts, drawings, users, etc. 
 
+## Firebase
+The SQL database stores its images for user drawings and profile pictures as URLs, hosted on Google's Firebase platform. When the user saves their drawing, it is uploaded to the Firebase bucket and the URL to the image is stored in the database.
+
+## Render 
+The backend is hosted on a free host called Render- which allows the application to be loaded across multiple devices without requiring that the user connect their own individual instances of the backend code.
+
 ### Prompt Storage and Scheduling
 
 The backend contains the WordFetch, WordNetProvider, SchedulerConfig, and BackendWordFetcher kotlin files in the package "prompter." This package is responsible for the daily generation and scheduling of prompts, which are then displayed by each user's device. These programs are explained in detail in the prompt section of this wiki. 
