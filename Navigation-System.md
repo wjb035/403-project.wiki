@@ -11,10 +11,10 @@
 * Icons are currently controlled by function getIconForItem(item), which returns the file path of the appropriate icon when provided a route/(item).
 
 # Icons Used:
-<img width="759" height="1860" alt="Icons" src="https://github.com/user-attachments/assets/acee7ff0-6329-4fa1-b6e1-9cc2402fab70" />
+<img width="340" height="1860" alt="Icons" src="https://github.com/user-attachments/assets/acee7ff0-6329-4fa1-b6e1-9cc2402fab70" />
 
 # Concept Art
-<img width="375" height="840" alt="CSC 403 Splash Screen" src="https://github.com/user-attachments/assets/6586c4b5-7d92-45e1-9c39-56c2111aaaed" />
-<img width="375" height="840" alt="CSC 403 App Home Screen" src="https://github.com/user-attachments/assets/6300228b-9e07-4b32-8564-7459f919119a" />
+<img width="360" height="480" alt="CSC 403 Splash Screen" src="https://github.com/user-attachments/assets/6586c4b5-7d92-45e1-9c39-56c2111aaaed" />
+<img width="360" height="480" alt="CSC 403 App Home Screen" src="https://github.com/user-attachments/assets/6300228b-9e07-4b32-8564-7459f919119a" />
 
 
