@@ -9,3 +9,6 @@ This helper function generates the profile picture and number of followers. It a
 
 ## PostSection
 This helper function displays all the previous drawings of the user. Each picture can be clicked on, which enlarges it and generates a basic like button. 
+
+# OtherProfileScreen
+There is also a second profile screen file called OtherProfileScreen, meant to view the accounts of other users. It has mostly the same functionality as ProfileScreen. The only addition is the ability to follow and unfollow the user being currently viewed.
