@@ -1,5 +1,6 @@
 # Navigation Controller:
-The Navigation Controller defined in MainActivity.kt controls how the user traverses within the app. 
+* The bottom-half of the screen is dedicated to a persistent navigation bar. 
+* The navigation bar contains iconButtons with links to the home
 
 ## Basic UI Roadmap:
 <img width="75%" height="75%" alt="UIroadmap" src="https://github.com/user-attachments/assets/8847fd33-ad3a-45a6-b17e-113741cea81b" />
@@ -11,6 +12,11 @@ The Navigation Controller defined in MainActivity.kt controls how the user trave
 * Navigation controller determines when the bottom navbar appears on the screen.
 * When a button is pressed, the button calls NavController which retrieves the appropriate route.
 * Icons are currently controlled by function getIconForItem(item), which returns the file path of the appropriate icon when provided a route/(item).
+
+# Navbar
+* The bottom-half of the screen is dedicated to a persistent navigation bar. 
+* The navbar contains iconButtons with links to the home screen, gallery, user search screen, user profile screen, and settings screen.
+* The user cannot access whiteboard screen directly from the navbar. Instead, the whiteboard can be accessed via button on the home screen.
 
 # Icons Used:
 <img width="40%" height="40%" alt="Icons" src="https://github.com/user-attachments/assets/acee7ff0-6329-4fa1-b6e1-9cc2402fab70" />
