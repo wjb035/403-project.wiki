@@ -1,4 +1,6 @@
 # Navigation Controller:
+The Navigation Controller defined in MainActivity.kt controls how the user traverses within the app. 
+
 ## Basic UI Roadmap:
 <img width="75%" height="75%" alt="UIroadmap" src="https://github.com/user-attachments/assets/8847fd33-ad3a-45a6-b17e-113741cea81b" />
 
